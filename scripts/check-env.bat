@@ -26,7 +26,7 @@ echo.
 echo == サービス応答 ==
 call :check_port Ollama http://127.0.0.1:11434
 call :check_port SillyTavern http://127.0.0.1:8000
-call :check_port GPT-SoVITS http://127.0.0.1:9880
+call :check_port GPT-SoVITS http://127.0.0.1:9880/speakers
 
 echo.
 if !FAIL! equ 0 (

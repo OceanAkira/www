@@ -52,7 +52,7 @@ echo "== サービス応答 =="
 if command -v curl >/dev/null 2>&1; then
   check_port "Ollama" "http://127.0.0.1:11434"
   check_port "SillyTavern" "http://127.0.0.1:8000"
-  check_port "GPT-SoVITS" "http://127.0.0.1:9880"
+  check_port "GPT-SoVITS" "http://127.0.0.1:9880/speakers"
 else
   echo "curl がないためポート確認をスキップしました"
 fi
