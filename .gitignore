@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+Thumbs.db
+# Editors
+.vscode/
+.idea/
+# Local models / large files
+*.ckpt
+*.pth
+*.gguf
+*.safetensors
+# Logs
+*.log
